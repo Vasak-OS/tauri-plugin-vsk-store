@@ -1,6 +1,6 @@
 {
   "name": "@vasakgroup/plugin-vsk-store",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": "Joaquin (Pato) Decima <joaquin.decima@vasak.net.ar>",
   "description": "Client for the VasakOS system store: verified owner, sync status and change notices (Created for VasakOS)",
   "type": "module",
@@ -23,13 +23,13 @@
     "pretest": "bun run build"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.3"
+    "@tauri-apps/api": "^2.13.0"
   },
   "devDependencies": {
     "@rollup/plugin-typescript": "^11.1.6",
-    "@types/bun": "^1.4.3",
-    "rollup": "^4.61.1",
-    "tslib": "^2.8.1",
+    "@types/bun": "^1.4.5",
+    "rollup": "^4.70.1",
+    "tslib": "^2.9.1",
     "typescript": "^5.9.3"
   },
   "repository": {
